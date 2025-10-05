@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="src/output.css">
+
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+</head>
+
+<body class="bg-navy-950 h-screen sm:h-[100vh] text-white flex items-center justify-center ">
+
+  <!-- main container -->
+  <div class="grid grid-cols-1 h-[90vh] w-[94vw] rounded-3xl mt-[5vh] mb-[2vh] gap-4
+  sm:grid sm:grid-cols-4 sm:grid-rows-2 sm:gap-4 sm:h-[70vh] sm:w-[75vw]"
+    style="grid-template-rows: 1.2fr repeat(6, 1fr);">
+
+    <!-- profile -->
+    <div class="bg-purple-600 rounded-xl
+    sm:row-span-2">
+
+      <div class="grid my-4 mx-10 sm:flex sm:flex-col" style="grid-template-columns: 1fr 3fr;">
+        <img class="h-[6vh] rounded-full border-3 border-white
+        sm:h-[8vh] sm:w-[8vh]" src="images/image-jeremy.png" alt="image-jeremy">
+        <div class="rounded-xl mt-1">
+          <p class="text-xs text-navy-200 ">Report for</p>
+          <h1 class="text-xl text-navy-100 sm:text-2xl sm:mr-20 sm:mb-[-10vh]">Jeremy Robson</h1>
+        </div>
+      </div>
+
+      <ul class="flex flex-row justify-evenly pt-1 h-[3.8vh] bg-navy-900 rounded-b-xl text-navy-200
+      sm:flex-col sm:h-[30vh] sm:pl-4 sm:mt-45 sm:rounded-xl">
+        <li id="daily">Daily</li>
+        <li id="weekly">Weekly</li>
+        <li id="monthly">Monthly</li>
+      </ul>
+    </div>
+
+    <!-- Work -->
+    <div class="card-holder">
+      <div class="card bg-orange-300">
+        <img src="images/icon-work.svg" alt="Work icon">
+      </div>
+
+      <div class="tracker">
+        <h2>Work</h2>
+        <div><img src="images/icon-ellipsis.svg" alt="icon-ellipsis"></div>
+        <p>32hrs</p>
+        <p>Last Week - 36hrs</p>
+      </div>
+
+    </div>
+
+    <!-- Play -->
+    <div class="card-holder">
+      <div class="card bg-blue-300">
+        <img src="images/icon-play.svg" alt="Play icon">
+      </div>
+
+      <div class="tracker">
+        <h2>Play</h2>
+        <div><img src="images/icon-ellipsis.svg" alt="icon-ellipsis"></div>
+        <p>10hrs</p>
+        <p>Last Week - 8hrs</p>
+      </div>
+
+    </div>
+
+    <!-- Study -->
+    <div class="card-holder">
+      <div class="card bg-pink-400">
+        <img src="images/icon-study.svg" alt="Study icon">
+      </div>
+
+      <div class="tracker">
+        <h2>Study</h2>
+        <div><img src="images/icon-ellipsis.svg" alt="icon-ellipsis"></div>
+        <p>4hrs</p>
+        <p>Last Week - 7hrs</p>
+      </div>
+
+    </div>
+
+    <!-- Exercise -->
+    <div class="card-holder">
+      <div class="card bg-green-400">
+        <img src="images/icon-exercise.svg" alt="Exercise icon">
+      </div>
+
+      <div class="tracker">
+        <h2>Exercise</h2>
+        <div><img src="images/icon-ellipsis.svg" alt="icon-ellipsis"></div>
+        <p>4hrs</p>
+        <p>Last Week - 5hrs</p>
+      </div>
+
+    </div>
+
+    <!-- Social -->
+    <div class="card-holder">
+      <div class="card bg-purple-700">
+        <img src="images/icon-social.svg" alt="Social icon">
+      </div>
+
+      <div class="tracker">
+        <h2>Social</h2>
+        <div><img src="images/icon-ellipsis.svg" alt="icon-ellipsis"></div>
+        <p>5hrs</p>
+        <p>Last Week - 10hrs</p>
+      </div>
+
+    </div>
+
+    <!-- Self Care -->
+    <div class="card-holder">
+      <div class="card bg-yellow-300">
+        <img src="images/icon-self-care.svg" alt="Self Care icon">
+      </div>
+
+      <div class="tracker">
+        <h2>Self Care</h2>
+        <div> <img src="images/icon-ellipsis.svg" alt="icon-ellipsis"></div>
+        <p>2hrs</p>
+        <p>Last Week - 2hrs</p>
+      </div>
+
+    </div>
+  </div>
+
+  </div>
+
+</body>
+
+
+<script src="src/script.js"></script>
+
+</html>
